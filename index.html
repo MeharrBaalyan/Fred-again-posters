@@ -1,79 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fred again.. — Tour Poster</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fred again.. — Places We've Never Been Tour</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <main class="poster">
-    <!-- Crowd Section -->
-    <div class="crowd">
-      <div class="crowd-content">
-        <h1>FRED AGAIN..</h1>
-        <p>PLACES WE'VE NEVER BEEN TOUR</p>
-      </div>
-    </div>
+<header class="hero" id="hero">
+  <canvas id="cv"></canvas>
+  <div class="hero-text">
+    <h1>Fred again..</h1>
+    <p>PLACES WE'VE NEVER BEEN TOUR</p>
+  </div>
+  <div class="scroll">SCROLL ↓</div>
+</header>
 
-    <!-- Stage & Deck -->
-    <section class="stage">
-      <div class="deck">
-        <!-- 2 Spinning Circles -->
-        <div class="jog left"></div>
-        <div class="jog right"></div>
-
-        <!-- 6 Simple Light-Up Pads -->
-        <div class="pads">
-          <label class="pad" style="--light-color: #ff5a1f;">
-            <input type="checkbox" />
-            <span class="date">12 Mar</span>
-            <span class="city">London</span>
-            <span class="voice">Alexandra Palace</span>
-          </label>
-
-          <label class="pad" style="--light-color: #00f0ff;">
-            <input type="checkbox" />
-            <span class="date">15 Mar</span>
-            <span class="city">Berlin</span>
-            <span class="voice">Velodrom</span>
-          </label>
-
-          <label class="pad" style="--light-color: #ff007f;">
-            <input type="checkbox" />
-            <span class="date">19 Mar</span>
-            <span class="city">Paris</span>
-            <span class="voice">Zénith</span>
-          </label>
-
-          <label class="pad" style="--light-color: #ffe600;">
-            <input type="checkbox" />
-            <span class="date">24 Mar</span>
-            <span class="city">Amsterdam</span>
-            <span class="voice">Ziggo Dome</span>
-          </label>
-
-          <label class="pad" style="--light-color: #00ff66;">
-            <input type="checkbox" />
-            <span class="date">28 Mar</span>
-            <span class="city">New York</span>
-            <span class="voice">Forest Hills Stadium</span>
-          </label>
-
-          <label class="pad" style="--light-color: #b000ff;">
-            <input type="checkbox" />
-            <span class="date">02 Apr</span>
-            <span class="city">Los Angeles</span>
-            <span class="voice">LA Coliseum</span>
-          </label>
+<section class="stage">
+  <div class="stage-inner">
+    <h2>DROP THE BEAT · PICK YOUR CITY</h2>
+    <div class="deck">
+      <div class="jog" id="j0"><i>FA..</i></div>
+      <div class="mixer">
+        <div class="led">
+          <div><small>BPM</small><br><b id="bpmv">124</b></div>
+          <div class="right"><small>LAYERS</small><br><b id="lay">0</b></div>
         </div>
+        <div class="steps" id="steps"></div>
+        <div class="pads" id="pads"></div>
+        <label class="tempo">TEMPO <input id="tempo" type="range" min="100" max="140" value="124" aria-label="Tempo"></label>
       </div>
-    </section>
+      <div class="jog" id="j1"><i>FA..</i></div>
+    </div>
+    <p class="hint">TAP PADS OR PRESS <kbd>1</kbd>–<kbd>6</kbd> · DRAG THE WHEELS TO SCRATCH</p>
+  </div>
+</section>
 
-    <!-- Fixed Ticket Button -->
-    <a href="https://www.fredagain.com" target="_blank" rel="noopener noreferrer" class="fixed-tickets">Get Tickets</a>
-  </main>
+<a class="tickets" id="tix" href="https://www.fredagain.com" target="_blank" rel="noopener noreferrer">Get Tickets</a>
 
+<script src="script.js"></script>
 </body>
 </html>
